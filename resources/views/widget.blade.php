@@ -143,7 +143,7 @@
                     this._errorShown = true;
                     this.messages.push({
                         from: 'bot',
-                        text: 'Maaf, ada kendala koneksi ke server Aranus. Coba beberapa saat lagi.',
+                        text: 'Maaf, ada kendala koneksi ke server. Coba beberapa saat lagi.',
                         time: new Date().toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })
                     });
                 }

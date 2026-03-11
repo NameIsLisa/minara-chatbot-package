@@ -26,7 +26,9 @@ class MinaraChatbotServiceProvider extends ServiceProvider
             __DIR__ . '/../assets' => public_path('vendor/minara-chatbot'),
         ], 'minara-chatbot-assets');
 
-        $this->loadRoutesFrom(__DIR__ . '/routes/web.php');
+        if (config('minara-chatbot.routes.enabled', true)) {
+            $this->loadRoutesFrom(__DIR__ . '/routes/web.php');
+        }
         $this->loadViewsFrom(__DIR__ . '/../resources/views', 'minara-chatbot');
         $this->loadMigrationsFrom(__DIR__ . '/../database/migrations');
     }
@@ -40,4 +42,3 @@ class MinaraChatbotServiceProvider extends ServiceProvider
         }
     }
 }
-
