@@ -1,17 +1,11 @@
 ﻿<p align="center">
 
-<h1 align="center">Minara Chatbot Plugin (Internship)</h1>
 
-<p align="center">
-Laravel Chatbot Integration Package<br>
-Developed for <b>CV. Aranus Technology</b>
-</p>
-
-<p align="center">
 <img src="https://img.shields.io/packagist/v/aranustech/plugin-chatbot-internship?style=for-the-badge" />
 <img src="https://img.shields.io/packagist/php-v/aranustech/plugin-chatbot-internship?style=for-the-badge" />
 <img src="https://img.shields.io/packagist/l/aranustech/plugin-chatbot-internship?style=for-the-badge" />
-<img src="https://img.shields.io/github/stars/aranustech/plugin-chatbot-internship?style=for-the-badge" />
+
+
 </p>
 
 ---
@@ -163,3 +157,4 @@ Bisa diubah oleh developer yang memakai:
 <p align="center">
 intern project
 </p>
+
