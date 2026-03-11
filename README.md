@@ -9,10 +9,11 @@ Developed for <b>CV. Aranus Technology</b>
 
 <p align="center">
 
-<img src="https://img.shields.io/packagist/v/aranus/minara-chatbot?style=for-the-badge" />
-<img src="https://img.shields.io/packagist/php-v/aranus/minara-chatbot?style=for-the-badge" />
-<img src="https://img.shields.io/packagist/l/aranus/minara-chatbot?style=for-the-badge" />
-<img src="https://img.shields.io/github/stars/aranus/minara-chatbot?style=for-the-badge" />
+<img src="https://img.shields.io/packagist/v/aranustech/plugin-chatbot-internship?style=for-the-badge" />
+<img src="https://img.shields.io/packagist/php-v/aranustech/plugin-chatbot-internship?style=for-the-badge" />
+<img src="https://img.shields.io/packagist/l/aranustech/plugin-chatbot-internship?style=for-the-badge" />
+<img src="https://img.shields.io/github/stars/aranustech/plugin-chatbot-internship?style=for-the-badge" />
+
 
 </p>
 
