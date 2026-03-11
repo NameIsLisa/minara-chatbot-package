@@ -4,7 +4,7 @@
 <img src="https://img.shields.io/packagist/v/aranustech/plugin-chatbot-internship?style=for-the-badge" />
 <img src="https://img.shields.io/packagist/php-v/aranustech/plugin-chatbot-internship?style=for-the-badge" />
 <img src="https://img.shields.io/packagist/l/aranustech/plugin-chatbot-internship?style=for-the-badge" />
-
+<img src="https://img.shields.io/github/license/NameIsLisa/minara-chatbot-package?style=for-the-badge" />
 
 </p>
 
