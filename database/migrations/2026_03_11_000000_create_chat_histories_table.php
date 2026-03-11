@@ -8,7 +8,11 @@ return new class extends Migration
 {
     public function up(): void
     {
-        Schema::create('minara_chat_histories', function (Blueprint $table) {
+        if (Schema::hasTable('chat_histories')) {
+            return;
+        }
+
+        Schema::create('chat_histories', function (Blueprint $table) {
             $table->id();
             $table->text('user_message');
             $table->text('bot_reply')->nullable();
@@ -19,7 +23,6 @@ return new class extends Migration
 
     public function down(): void
     {
-        Schema::dropIfExists('minara_chat_histories');
+        Schema::dropIfExists('chat_histories');
     }
 };
-

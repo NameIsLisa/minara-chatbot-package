@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class ChatHistory extends Model
 {
-    protected $table = 'minara_chat_histories';
+    protected $table = 'chat_histories';
 
     protected $fillable = [
         'user_message',
@@ -14,4 +14,3 @@ class ChatHistory extends Model
         'session_id',
     ];
 }
-

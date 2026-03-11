@@ -1,6 +1,6 @@
 ﻿<p align="center">
 
-<h1 align="center">Minara Chatbot Widget</h1>
+<h1 align="center">Minara Chatbot Plugin (Internship)</h1>
 
 <p align="center">
 Laravel Chatbot Integration Package<br>
@@ -8,22 +8,17 @@ Developed for <b>CV. Aranus Technology</b>
 </p>
 
 <p align="center">
-
 <img src="https://img.shields.io/packagist/v/aranustech/plugin-chatbot-internship?style=for-the-badge" />
 <img src="https://img.shields.io/packagist/php-v/aranustech/plugin-chatbot-internship?style=for-the-badge" />
 <img src="https://img.shields.io/packagist/l/aranustech/plugin-chatbot-internship?style=for-the-badge" />
 <img src="https://img.shields.io/github/stars/aranustech/plugin-chatbot-internship?style=for-the-badge" />
-
-
-</p>
-
 </p>
 
 ---
 
 # Plugin Chatbot Minara
 
-**Minara Chatbot Widget** adalah package untuk Laravel yang memudahkan integrasi UI chatbot ke aplikasi web.
+**Minara Chatbot Plugin** adalah package untuk Laravel yang memudahkan integrasi UI chatbot ke aplikasi web.
 
 - UI widget berbasis Blade + Alpine.js
 - Endpoint bawaan untuk menyimpan chat dan mengambil suggested questions
@@ -36,7 +31,7 @@ Developed for <b>CV. Aranus Technology</b>
 Install package menggunakan Composer:
 
 ```bash
-composer require aranus/minara-chatbot
+composer require aranustech/plugin-chatbot-internship
 ```
 
 Laravel akan otomatis mendeteksi package melalui **Package Auto Discovery**.
@@ -60,7 +55,7 @@ php artisan migrate
 
 # 🚀 Usage
 
-Tempatkan directive ini di layout yang ingin ditampilkan chatbot:
+Tempelkan directive ini di layout yang ingin ditampilkan chatbot:
 
 ```blade
 @yield('content')
@@ -73,7 +68,7 @@ Catatan: widget membutuhkan Alpine.js.
 
 # ⚙️ Configuration
 
-Minimal konfigurasi (override WS agar pakai server kamu sendiri):
+Override WS (agar pakai server kamu sendiri):
 
 ```env
 MINARA_CHATBOT_WS_URL=wss://your-ws-url
@@ -99,12 +94,12 @@ MINARA_CHATBOT_ROUTES_ENABLED=true
 
 ---
 
-# 💾 Chat Storage
+# 💾 Chat History Storage
 
-Package ini menyediakan penyimpanan riwayat percakapan ke database dengan tabel:
+Package ini menyimpan riwayat percakapan ke database menggunakan tabel:
 
 ```text
-minara_chat_histories
+chat_histories
 ```
 
 Struktur tabel:
@@ -146,7 +141,7 @@ Bisa diubah oleh developer yang memakai:
 
 ---
 
-# 🧩 Requirements
+# ⚙️ Requirements
 
 - PHP 8.1+
 - Laravel 10 / 11 / 12
@@ -157,24 +152,14 @@ Bisa diubah oleh developer yang memakai:
 
 # 📁 Package Information
 
-| Item       | Value                  |
-| ---------- | ---------------------- |
-| Package    | aranus/minara-chatbot   |
-| Framework  | Laravel                |
-| License    | MIT                    |
-| Maintainer | CV. Aranus Technology  |
-
----
-
-# 🏢 Maintainer
-
-Developed and maintained by:
-
-**CV. Aranus Technology**
+| Item      | Value                               |
+|----------|-------------------------------------|
+| Package  | aranustech/plugin-chatbot-internship |
+| Framework| Laravel                             |
+| License  | MIT                                 |
 
 ---
 
 <p align="center">
-
 intern project
 </p>
